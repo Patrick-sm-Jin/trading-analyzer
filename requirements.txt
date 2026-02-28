@@ -1,0 +1,7 @@
+notion-client
+python-dotenv
+pandas
+matplotlib
+numpy
+requests
+schedule
